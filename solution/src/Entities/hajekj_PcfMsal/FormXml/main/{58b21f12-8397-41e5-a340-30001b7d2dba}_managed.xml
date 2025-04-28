@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{58b21f12-8397-41e5-a340-30001b7d2dba}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{a86819d6-b80a-4351-afb3-fee1aec89dcb}" IsUserDefined="1">
+          <labels>
+            <label description="Obecné" languagecode="1029" />
+            <label description="General" languagecode="1033" />
+            <label description="Ogólne" languagecode="1045" />
+            <label description="Общие сведения" languagecode="1049" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{e9a309f1-b320-43be-bfaf-23e29c83b6e9}">
+                  <labels>
+                    <label description="Obecné" languagecode="1029" />
+                    <label description="General" languagecode="1033" />
+                    <label description="Ogólne" languagecode="1045" />
+                    <label description="Общие сведения" languagecode="1049" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{fa094097-0636-442d-b4ba-a97453bb65ee}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="hajekj_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="hajekj_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d4cf0fb7-75cd-4e99-8a6b-f5b36d6fb746}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

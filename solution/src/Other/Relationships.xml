@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_hajekj_pcfmsal" />
+  <EntityRelationship Name="lk_hajekj_pcfmsal_createdby" />
+  <EntityRelationship Name="lk_hajekj_pcfmsal_modifiedby" />
+  <EntityRelationship Name="owner_hajekj_pcfmsal" />
+  <EntityRelationship Name="team_hajekj_pcfmsal" />
+  <EntityRelationship Name="user_hajekj_pcfmsal" />
+</EntityRelationships>

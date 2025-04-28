@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b84f76bd-591f-f011-998a-7c1e5275cfe9}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{ab8b72a3-83d4-43e8-b097-d88d7d7d1059}" IsUserDefined="1" name="New Tab" labelid="{3084d2b8-4016-4f96-9606-7b37df9a11f6}">
+          <labels>
+            <label description="New Tab" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{4e04b527-146f-4116-a078-977c8a650162}" name="New Section" labelid="{8e3f02ab-3cc7-472f-ba91-d61d5f1ef60c}">
+                  <labels>
+                    <label description="New Section" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7dece47a-42ae-451e-8df0-be4b058de783}" labelid="{dc1d0866-104f-4767-a369-d046fe9940b3}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="hajekj_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="hajekj_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8ba0c096-9c61-4e54-b088-2cc3c4b1a212}" locklevel="0" colspan="1" rowspan="1" showlabel="false" labelid="{fb4bd039-e044-467d-8177-fe15af6d1040}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="hajekj_name" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="hajekj_name" disabled="false" uniqueid="{996eaa95-fe12-4c10-89a5-a855f8445785}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{af48ff89-5a31-45cd-b667-38a442658f45}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{fecc61dd-bac0-4a90-a8d7-b2293703fb78}" showlabel="false" labelid="{4a334d41-508c-4a51-b155-8b3095b92ae3}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{4139539a-0dad-43f6-b751-b5f902d5731a}" showlabel="false" labelid="{32ad71b9-b680-4b1c-a01a-535cb7a5161c}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{efbfb030-285b-4fbd-8476-b2e87d09e280}" showlabel="false" labelid="{5b872561-4ecb-40e0-8de8-e535ca27e620}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{69821c2f-37a8-436c-8a40-6b2929ca494d}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{cbe3f0a2-3f45-4970-a62e-3e402725e2b3}" showlabel="false" labelid="{71ea8401-9bb0-43b1-a604-7fb41f675873}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{f9f7e267-21a0-46fa-aa60-cd6c8721ebbd}" showlabel="false" labelid="{93e96620-6fc5-460b-8196-fac94c9633d3}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{153c7d3e-5c8e-46b3-94bc-a6f64deaf423}" showlabel="false" labelid="{0e5363a9-6e14-4a73-94d1-f895c2ddcb84}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Role Id="{627090ff-40a3-4053-8790-584edc5be201}" />
+        <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{996eaa95-fe12-4c10-89a5-a855f8445785}">
+          <customControl id="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}">
+            <parameters>
+              <datafieldname>hajekj_name</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="hajekj_hajekj.PCF.Msal1">
+            <parameters>
+              <sampleProperty type="SingleLine.Text">hajekj_name</sampleProperty>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="hajekj_hajekj.PCF.Msal1">
+            <parameters>
+              <sampleProperty type="SingleLine.Text">hajekj_name</sampleProperty>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="hajekj_hajekj.PCF.Msal1">
+            <parameters>
+              <sampleProperty type="SingleLine.Text">hajekj_name</sampleProperty>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Msal1" languagecode="1033" />
+    </LocalizedNames>
+  </systemform>
+</forms>
